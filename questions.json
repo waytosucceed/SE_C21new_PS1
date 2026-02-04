@@ -1,0 +1,207 @@
+{
+  "heading": "SE6Ratios to percentage",
+  "topics": [
+    {
+        "heading": "Ratios to percentage",
+        "questions": [
+          {
+    "questionNo": 1,
+    "question": [
+          "Express the ratio ¼ : ¾ as percentages","<br> ______% : ______%"],
+    "input": [ "",""],
+    "answer": ["25","75"]
+  },
+  {
+    "questionNo": 2,
+    "question": [
+          "Express the following ratio using percentages<br> 3 : 2 = ______% : ______%"],
+    "input": [ "",""],
+    "answer": ["60","40"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+          "Express the following ratio using percentages<br> 3 : 5 : 2 = ______% : ______% : ______%"],
+    "input": [ "","",""],
+    "answer": ["30","50","20"]
+  },
+  {
+    "questionNo": 4,
+    "question": [
+          "Express the ratio 2 : 2 : 6 as percentages<br> ______% : ______% : ______%"],
+    "input": [ "","",""],
+    "answer": ["20","20","60"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+          "Express the following ratio using percentages<br> 5 : 3 = ______.______% : ______.______%"],
+    "input": [ "","","",""],
+    "answer": ["62","5","37","5"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["In a pet shelter, the ratio of cats to dogs is 3:5. What percentage of the animals are dogs?"],
+    "options": [
+      { "text": "62.5%" },
+      { "text": "40%" },
+      { "text": "50%" },
+      { "text": "57.9%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Sam, Lily, and Noah share a box of crayons in the ratio 5:3:2. What percentage of the crayons does Lily get?"],
+    "options": [
+      { "text": "20%" },
+      { "text": "30%" },
+      { "text": "25%" },
+      { "text": "15%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["A bag contains red, blue, and green marbles in the ratio 2:3:5. What percentage of the marbles are blue?"],
+    "options": [
+      { "text": "30%" },
+      { "text": "20%" },
+      { "text": "50%" },
+      { "text": "40%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": ["In a music class, the ratio of piano players to guitar players is 4:6. If 1 in every 2 guitar players has their own instrument, what percentage of the class has their own guitar?"],
+    "options": [
+      { "text": "20%" },
+      { "text": "25%" },
+      { "text": "30%" },
+      { "text": "60%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": ["A school has students in the ratio of 9:1 (Day Scholars : Boarders). If 2 in every 9 day scholars take the bus, what percentage of the total students take the bus?"],
+    "options": [
+      { "text": "16%" },
+      { "text": "24%" },
+      { "text": "22%" },
+      { "text": "20%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["The ratio of black and white tiles in a box is 3:7. What percentage of the tiles in the box are white?"],
+    "options": [
+      { "text": "40%" },
+      { "text": "50%" },
+      { "text": "60%" },
+      { "text": "70%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 12,
+    "question": ["Convert the ratio 2:3:5 into percentages."],
+    "options": [
+      { "text": "10% : 30% : 60%" },
+      { "text": "20% : 30% : 50%" },
+      { "text": "25% : 25% : 50%" },
+      { "text": "15% : 35% : 50%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["Rewrite the ratio 13:7 using percentages."],
+    "options": [
+      { "text": "13% : 7%" },
+      { "text": "65% : 35%" },
+      { "text": "35% : 65%" },
+      { "text": "70% : 30%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["A box contains items in the ratio 1 to 4. What is this ratio as percentages?"],
+    "options": [
+      { "text": "80% : 20%" },
+      { "text": "10% : 40%" },
+      { "text": "20% : 80%" },
+      { "text": "40% : 10%" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": ["For every 9 people who own a pet, 11 do not. What percentage of the total group are pet owners?"],
+    "options": [
+      { "text": "9%" },
+      { "text": "45%" },
+      { "text": "55%" },
+      { "text": "75%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": ["Leo and Nora share a sum of money in the ratio 2:5. Nora then gives two-fifths of her share to Emma. Who ends up with the largest amount?"],
+    "options": [
+      { "text": "Leo" },
+      { "text": "Emma" },
+      { "text": "Nora" },
+      { "text": "Everyone gets the same" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": ["A pasta recipe uses sauce and cheese in the ratio 4:1. If there are 200g of sauce, how much cheese is needed and what percentage of the mix is cheese?"],
+    "options": [
+      { "text": "50g and 20%" },
+      { "text": "60g and 30%" },
+      { "text": "80g and 25%" },
+      { "text": "100g and 33%" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["In the ratio x:5, x makes up 75% of the total. What is the value of x?"],
+    "options": [
+      { "text": "10" },
+      { "text": "15" },
+      { "text": "5" },
+      { "text": "20" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Zoe works from 3 PM to 6 PM. Max works from 6 PM to 10 PM. Ivy works from 1 PM to 3 PM. What percentage of total work hours (1 PM–10 PM) does Max work?"],
+    "options": [
+      { "text": "40%" },
+      { "text": "44.4%" },
+      { "text": "50%" },
+      { "text": "33.3%" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+          "In a library, 60% of books are fiction. There are equal numbers of comics and biographies.<br>Write the ratio of fiction : comics : biographies in simplest form.<br> ______ : ______ : ______"],
+    "input": [ "","",""],
+    "answer": ["3","1","1"]
+  }
+]
+
+      }
+  ]
+}
